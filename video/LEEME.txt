@@ -1,0 +1,9 @@
+Coloca aquí los videos del sitio:
+  video_bienvenida.mp4
+  video_despedidda.mp4
+Formato recomendado: MP4 (H.264 + AAC). GitHub no acepta archivos de más de 100 MB.
+
+NOTA v5: en el sitio, la sección «Video de bienvenida» carga video_despedida.mp4 y la sección
+«Video de despedida» carga video_bienvenida.mp4 (los nombres de archivo están intercambiados desde v4,
+commit «Intercambio en los videos»). Si renombras los archivos, intercambia también las rutas en talento.html.
+Cada video tiene una miniatura en img/posters/ (se genera con: ffmpeg -ss 1.5 -i video.mp4 -frames:v 1 -vf scale=640:-2 poster.jpg).
